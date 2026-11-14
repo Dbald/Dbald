@@ -1,5 +1,5 @@
 # What's good — I'm Devin Baldwin 👋🏾  
-### Creative Technologist | XR Developer | WebXR Builder | Educator
+### Creative Technologist | WebXR Developer | Educator
 
 I build immersive web experiences, creative tools, and educational technology that help people learn, explore, and create in new ways.
 
